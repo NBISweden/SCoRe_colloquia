@@ -1,9 +1,9 @@
 # Zensical configuration
 # See https://zensical.org/docs/setup/basics/
 [project]
-site_name = "SCoRe user documentation"
-site_url = "https://docs.score.nbis.se/"
-repo_url = "https://github.com/NBISweden/SCoRe_user_doc"
+site_name = "SCoRe colloquia"
+site_url = "https://richelbilderbeek.github.io/SCoRe_colloquia/"
+repo_url = "https://github.com/richelbilderbeek/SCoRe_colloquia"
 edit_uri = "blob/main/docs/"
 
 nav = [
