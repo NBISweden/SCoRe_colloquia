@@ -1,15 +1,15 @@
-# SCoRe user documentation
+# SCoRe colloquia
 
 <!-- markdownlint-disable MD013 --><!-- Badges cannot be split up over lines, hence will break 80 characters per line -->
 
-[![Check links](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/check_links.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/check_links.yaml)
-[![Check Markdown](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/check_markdown.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/check_markdown.yaml)
-[![Check spelling](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/check_spelling.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/check_spelling.yaml)
-[![Create website](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/create_website.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCORe_user_doc/actions/workflows/create_website.yaml)
+[![Check links](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/check_links.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/check_links.yaml)
+[![Check Markdown](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/check_markdown.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/check_markdown.yaml)
+[![Check spelling](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/check_spelling.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/check_spelling.yaml)
+[![Create website](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/create_website.yaml/badge.svg?branch=main)](https://github.com/NBISweden/SCoRe_colloquia/actions/workflows/create_website.yaml)
 
 <!-- markdownlint-enable MD013 -->
 
-- [Go to the nicely rendered site](https://NBISweden.github.io/SCoRe_user_doc/)
+- [Go to the nicely rendered site](https://NBISweden.github.io/SCoRe_colloquia/)
 
 ## Files used by continuous integration scripts
 
