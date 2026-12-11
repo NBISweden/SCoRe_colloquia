@@ -1,0 +1,73 @@
+name: Create website
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/create_website.yaml
+      - 'docs/**'
+      - zensical.toml
+      - requirements.txt
+  workflow_run:
+    workflows: ["Update content"]
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Intermediate files needed for ./scripts/create_courses_page.sh,
+      # where 'docs/courses_2.md' is created by 'update_courses.yaml'
+      - name: Remove intermediate files
+        run: |
+          rm docs/courses_1.md
+          rm docs/courses_2.md
+          rm docs/index_1.md
+          rm docs/index_2.md
+          rm docs/other_1.md
+          rm docs/other_2.md
+          rm docs/storage_1.md
+          rm docs/storage_2.md
+          rm docs/web_host_1.md
+          rm docs/web_host_2.md
+
+      - name: Build website
+        run: zensical build --clean
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
