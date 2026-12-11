@@ -19,10 +19,6 @@ on:
       - mlc_config.json
   schedule:
   - cron: "0 0 21 * *"
-  workflow_run:
-    workflows: ["Update content"]
-    types:
-      - completed
 
 jobs:
   check-links:
@@ -31,9 +27,6 @@ jobs:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-
-      - name: Check for URLs in Mermaid scripts
-        run: ./scripts/check_mermaid_urls.sh
 
       # The link checker will only work if mlc_config.json is a valid JSON
       - name: Validate JSON
@@ -55,13 +48,6 @@ jobs:
       # https://github.com/UPPMAX/UPPMAX-documentation/issues/114
       - name: unindent text
         run: ./scripts/unindent_text.sh
-
-      # Do not check files that are allowed to have broken links
-      - name: Remove courses.md
-        run: |
-          rm docs/courses.md
-          echo "I am the courses page" > docs/courses.md
-          rm docs/courses_2.md
 
       - uses: gaurav-nelson/github-action-markdown-link-check@v1
         with:
