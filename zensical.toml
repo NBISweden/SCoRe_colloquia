@@ -7,17 +7,7 @@ repo_url = "https://github.com/NBISweden/SCoRe_user_doc"
 edit_uri = "blob/main/docs/"
 
 nav = [
-  { "Start" = "index.md" },
-  { "Resources" = [
-    { "Overview" = "resources.md" },
-    { "Compute" = "compute.md" },
-    { "Courses" = "courses.md" },
-    { "Course material" = "course_materials.md" },
-    { "Efficient compute" = "efficiency.md" },
-    { "Other" = "other.md" },
-    { "Storage" = "storage.md" },
-    { "Web hosting" = "web_host.md" },
-  ] },
+  { "Start" = "README.md" },
   { "FAQ" = "faq.md" },
   { "Contributing" = "CONTRIBUTING.md" },
   { "Contact us" = "contact_us.md" },
