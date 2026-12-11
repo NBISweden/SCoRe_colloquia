@@ -9,11 +9,6 @@ on:
       - 'docs/**'
       - zensical.toml
       - requirements.txt
-  workflow_run:
-    workflows: ["Update content"]
-    types:
-      - completed
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -36,21 +31,6 @@ jobs:
 
       - name: Install dependencies
         run: pip install -r requirements.txt
-
-      # Intermediate files needed for ./scripts/create_courses_page.sh,
-      # where 'docs/courses_2.md' is created by 'update_courses.yaml'
-      - name: Remove intermediate files
-        run: |
-          rm docs/courses_1.md
-          rm docs/courses_2.md
-          rm docs/index_1.md
-          rm docs/index_2.md
-          rm docs/other_1.md
-          rm docs/other_2.md
-          rm docs/storage_1.md
-          rm docs/storage_2.md
-          rm docs/web_host_1.md
-          rm docs/web_host_2.md
 
       - name: Build website
         run: zensical build --clean
