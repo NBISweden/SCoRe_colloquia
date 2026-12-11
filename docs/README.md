@@ -1,7 +1,5 @@
 # Welcome to the SCoRe colloquia website
 
-![SCoRe logo](logo/score_logo_42_x_24.png)
-
 - Goal: to meet and connect with people that do
   similar things and share knowledge.
 - Frequency: every two weeks, except for holidays

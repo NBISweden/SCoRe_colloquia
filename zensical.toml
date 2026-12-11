@@ -14,7 +14,7 @@ nav = [
 ]
 
 [project.theme]
-logo = "logo/score_logo_410x233.png"
+logo = "logo/score_logo.svg"
 features = [
   "toc.integrate",
   "navigation.tabs",

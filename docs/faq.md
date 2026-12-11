@@ -16,7 +16,7 @@ It is the first public site about the SCoRe colloquia.
 
 ???- question "What is the SCoRe logo?"
 
-    ![SCoRe logo](logo/score_logo.png)
+    ![SCoRe logo](logo/score_logo.svg)
 
     The SCoRe logo.
 
